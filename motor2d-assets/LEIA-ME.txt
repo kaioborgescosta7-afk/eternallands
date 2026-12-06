@@ -1,8 +1,0 @@
-Motor2D · imagens extraídas do base64
-Destino no GitHub: kaioborgescosta7-afk/eternallands, branch arhen, pasta motor2d-assets/
-URL base: https://raw.githubusercontent.com/kaioborgescosta7-afk/eternallands/arhen/motor2d-assets/
-Cada arquivo tem a URL final no MANIFEST.json (campo "url") e o lugar do Motor2D.html onde estava (campo "origem").
-
-Como subir: o upload pelo navegador aceita até 100 arquivos por vez, então envie uma pasta de cada vez
-(npc/aldeao, npc/ferreiro… tex, player, recortes, remendo). Nenhuma pasta tem mais de 32 arquivos.
-Se usar Git ou GitHub Desktop, basta copiar a pasta motor2d-assets inteira para a raiz do repositório.
